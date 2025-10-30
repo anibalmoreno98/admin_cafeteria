@@ -66,6 +66,8 @@
           <td>
             <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modificarUsuarioModal">Modificar</button>
             <button class="btn btn-danger btn-sm">Borrar</button>
+            <button class="btn btn-info btn-sm" data-bs-toggle="modal" data-bs-target="#historialBalanceModal">Historial</button>
+            <button class="btn btn-warning btn-sm" data-bs-toggle="modal" data-bs-target="#historialPedidosModal">Pedidos</button>
           </td>
         </tr>
         <!-- Más usuarios aquí -->
@@ -123,6 +125,112 @@
             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
           </div>
         </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Historial de Balance -->
+  <div class="modal fade" id="historialBalanceModal" tabindex="-1" aria-labelledby="historialBalanceLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="historialBalanceLabel">Historial de Balance - Juan Pérez</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <table class="table table-bordered">
+            <thead class="table-light">
+              <tr>
+                <th>Fecha</th>
+                <th>Descripción</th>
+                <th>Cambio (€)</th>
+                <th>Saldo Final (€)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2025-10-01</td>
+                <td>Recarga inicial</td>
+                <td>+20.00</td>
+                <td>20.00</td>
+              </tr>
+              <tr>
+                <td>2025-10-05</td>
+                <td>Compra bocadillo</td>
+                <td>-2.50</td>
+                <td>17.50</td>
+              </tr>
+              <tr>
+                <td>2025-10-10</td>
+                <td>Recarga</td>
+                <td>+20.00</td>
+                <td>37.50</td>
+              </tr>
+              <tr>
+                <td>2025-10-12</td>
+                <td>Compra café</td>
+                <td>-2.30</td>
+                <td>35.20</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Historial de Pedidos -->
+  <div class="modal fade" id="historialPedidosModal" tabindex="-1" aria-labelledby="historialPedidosLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="historialPedidosLabel">Historial de Pedidos - Juan Pérez</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <table class="table table-bordered">
+            <thead class="table-light">
+              <tr>
+                <th>Fecha</th>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Total (€)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2025-10-03</td>
+                <td>Bocadillo vegetal</td>
+                <td>1</td>
+                <td>2.50</td>
+              </tr>
+              <tr>
+                <td>2025-10-05</td>
+                <td>Café con leche</td>
+                <td>2</td>
+                <td>3.00</td>
+              </tr>
+              <tr>
+                <td>2025-10-08</td>
+                <td>Agua mineral</td>
+                <td>1</td>
+                <td>1.00</td>
+              </tr>
+              <tr>
+                <td>2025-10-12</td>
+                <td>Sandwich mixto</td>
+                <td>1</td>
+                <td>2.70</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
       </div>
     </div>
   </div>
